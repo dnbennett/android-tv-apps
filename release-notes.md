@@ -1,5 +1,5 @@
-Surround Player 3.22 · Simple Home 2.2
+Surround Player 3.23 · Simple Home 2.2
 © 2026 Daniel Bennett · dnbennett.neocities.org
 
-- Simple Home 2.2: the round Options and eye buttons at the top right are no longer cut off at the screen edge, and the app has a new hexagon house icon and banner.
-- Surround Player 3.22: unchanged.
+- Surround Player 3.23: surround sound in any PCM format (24-bit, 32-bit and float as well as 16-bit, for example a 7.1 Atmos bed) is now converted to Dolby Digital 5.1 for the amp, instead of arriving as stereo over HDMI ARC.
+- Simple Home 2.2: unchanged.
